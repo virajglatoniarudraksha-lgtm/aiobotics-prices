@@ -1,0 +1,11 @@
+# Cloudflare Pages / Netlify. Short cache so a daily price update is visible quickly.
+/*
+  Access-Control-Allow-Origin: *
+/prices.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=60, must-revalidate
+  Access-Control-Allow-Origin: *
+/catalog-delta.json
+  Content-Type: application/json; charset=utf-8
+  Cache-Control: public, max-age=60, must-revalidate
+  Access-Control-Allow-Origin: *
